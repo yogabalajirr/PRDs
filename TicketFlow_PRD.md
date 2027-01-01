@@ -9,7 +9,7 @@
 | **Version** | 1.0 |
 | **Status** | MVP — Built, not yet validated with real users |
 | **Author** | Yogabalaji R R |
-| **Last updated** | June 2026 |
+| **Last updated** | January 2027 |
 
 ---
 
