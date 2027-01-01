@@ -7,7 +7,7 @@
 | **Document** | Product Requirements Document (PRD) |
 | **Product** | TicketFlow — Customer Support Platform |
 | **Version** | 1.0 |
-| **Status** | MVP — Built & validated |
+| **Status** | MVP — Built, not yet validated with real users |
 | **Author** | Yogabalaji R R |
 | **Last updated** | June 2026 |
 
@@ -42,7 +42,7 @@ The MVP delivers the full ticketing loop — capture, triage, respond, resolve �
 
 - **Who it's for:** SMB support teams (5–50 agents) underserved by heavyweight incumbents.
 - **Core promise:** Handle real tickets within 15 minutes of signup, without an implementation project.
-- **What ships in v1:** The complete ticketing loop plus SLA, routing, customer portal, reporting, and AI assist (13 capabilities).
+- **What ships in v1:** The complete ticketing loop plus SLA, routing, customer portal, reporting, AI assist, and a macOS desktop app (15 capabilities, listed in section 7.1).
 - **What's deliberately deferred:** Live chat, knowledge base, extra channels, mobile apps, public API, and billing UI — reserved for v2.
 
 ---
